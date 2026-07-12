@@ -17,4 +17,4 @@ void listfiles(char* path) {
 int main(int argc, char* argv[]) {
     listfiles(argv[1]);
 }
-// in perl is perl <<-EOF print "$_\n" for <*>; EOF
+// in perl is perl -E 'print "$_\n" for <*>;'
